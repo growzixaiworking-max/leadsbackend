@@ -1,0 +1,11 @@
+sqlalchemy
+psycopg2-binary
+gunicorn
+uvicorn
+fastapi
+pydantic
+python-dotenv
+apify-client
+dnspython
+requests
+pandas
